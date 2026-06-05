@@ -1,17 +1,33 @@
 {
-  "name": "wikituber-frontend",
-  "type": "module",
-  "version": "0.0.1",
-  "engines": {
-    "node": ">=22.12.0"
-  },
-  "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
-  },
-  "dependencies": {
-    "astro": "^6.4.4"
-  }
+	"name": "genu-page",
+	"description": "Página web de Genu",
+	"type": "module",
+	"version": "0.0.1",
+	"private": true,
+	"engines": {
+		"node": ">=22.12.0"
+	},
+	"imports": {
+		"#components/*": "./src/components/*",
+		"#layouts/*": "./src/layouts/*",
+		"#scripts/*": "./src/scripts/*",
+		"#styles/*": "./src/styles/*"
+	},
+	"scripts": {
+		"dev": "astro dev",
+		"dist": "astro build",
+		"preview": "astro preview",
+		"astro": "astro",
+		"update": "bun add @astrojs/compiler-rs@latest astro@latest && bun add -d typescript@latest @biomejs/biome@latest @types/bun@latest"
+	},
+	"dependencies": {
+		"astro": "^6.4.4",
+		"@astrojs/compiler-rs": "latest"
+	},
+	"devDependencies": {
+		"typescript": "6.0.3",
+		"@biomejs/biome": "2.4.16",
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {}
 }

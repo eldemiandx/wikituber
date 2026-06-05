@@ -1,5 +1,33 @@
 {
-  "extends": "astro/tsconfigs/strict",
-  "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist"]
+	"extends": "astro/tsconfigs/strict",
+	"compilerOptions": {
+		// Configuración del entorno con últimas funciones.
+		"lib": ["ESNext"],
+		"target": "ESNext",
+		"module": "preserve",
+		"moduleDetection": "force",
+		"jsx": "preserve",
+		"allowJs": false,
+
+		// Configuración de módulos
+		"moduleResolution": "bundler",
+		"allowImportingTsExtensions": true,
+		"verbatimModuleSyntax": true,
+		"noEmit": true,
+
+		// Buenas prácticas
+		"checkJs": false,
+		"strict": true,
+		"skipLibCheck": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		"noImplicitOverride": true,
+
+		// Ajustes estrictos (desactivados por defecto)
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noPropertyAccessFromIndexSignature": true
+	},
+	"include": [".astro/types.d.ts", "src/**/*"],
+	"exclude": ["node_modules", "dist", "docs", "out"]
 }
